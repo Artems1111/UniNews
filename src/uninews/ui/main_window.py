@@ -368,5 +368,6 @@ class UniNewsWindow(QMainWindow):
         super().closeEvent(event)
 
     def quit_now(self) -> None:
+        self.database.clear()
         self.database.close()
         QApplication.quit()
